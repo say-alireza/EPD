@@ -7,14 +7,5 @@
     "isFull": false,
     "feeTomans": 80000,
     "feeFa": "80,000 تومان"
-  },
-  {
-    "id": "slot-mx22zjuk",
-    "title": "پنج شنبه ساعت 10:00 تا 12:00",
-    "capacity": 12,
-    "remainingSeats": 12,
-    "isFull": false,
-    "feeTomans": 80000,
-    "feeFa": "80,000 تومان"
   }
 ]
